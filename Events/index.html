@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    
+</style>
+<body>
+       <div>
+        <ul id="images">
+           <li><img id="1" width="200px" src="https://images.pexels.com/photos/34726864/pexels-photo-34726864.jpeg" alt=""></li>
+           <li><img id="2" width="200px" src="https://images.pexels.com/photos/34726864/pexels-photo-34726864.jpeg" alt=""></li>
+           <li><img id="3" width="200px" src="https://images.pexels.com/photos/34726864/pexels-photo-34726864.jpeg" alt=""></li>
+        
+        </ul>
+       </div>
+</body>
+
+
+    <script>
+        document.querySelector("#images").addEventListener("click",function(e)
+    {
+            console.log(e.target.parentNode)
+            let removeit=e.target.parentNode
+           // removeit.remove()
+            removeit.parentNode.removeChild(removeit)
+    })
+
+        //events ->> type,timestamo,preventedefault,target,toElement , currentTarget , client,screen x and y altkey ,keycode
+        //event propogationv ==> 1 event bubbling -> false ,, 2.Event capturing -> true.  e.stoppropogation () stops propogation from the below to up
+        //events invoke on activity
+    </script>
+</html>
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Click Circle</title>
+  <style>
+
+        body
+        {
+            background: black;
+            color: white;
+            cursor: pointer;
+        }
+
+        .circle
+        {
+            width: 10px;
+            height: 10px;
+            background-color: white;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            position: absolute;
+        }
+  </style>
+</head>
+
+<body>
+
+<script>
+    document.addEventListener("click",function(e)
+{
+    console.log(e);
+    
+  const circle=document.createElement("div");
+  circle.classList.add("circle")
+  circle.style.left=`${e.clientX}px`
+  circle.style.top=`${e.clientY}px`
+
+  document.body.appendChild(circle)
+});
+</script>
+
+</body>
+</html> -->

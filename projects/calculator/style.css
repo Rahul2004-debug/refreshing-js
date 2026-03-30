@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+     box-sizing: border-box;
+    /* in general css uses content box model  */
+    /* Width = content only
+Padding and border are added outside that width */
+}
+
+body
+{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(50deg, #131212,#9371a5)
+    /* 0deg → bottom to top
+    90deg → left to right
+    180deg → top to bottom
+    270deg → right to left */
+    
+}
+
+.calculator
+{
+    border: 1px solid #717377;
+    padding: 20px;
+    border-radius: 15px;
+    background:transparent;
+    box-shadow: 0px 3px 15px rgba(153, 140, 132, 0.5);
+    cursor: pointer;
+
+}
+
+input
+{
+    color: #fff;
+    width: 320px;
+    border: none;
+    padding: 24px;
+    margin: 12px;
+    background: transparent;/* “Do not draw any background at all — show whatever is behind me.” */
+    text-align: right;
+    border-radius: 10px;
+    box-shadow: 0px 3px 15px 2 rgbs(84,84,84,0.2);
+    font-size: 40px;
+}
+
+input::placeholder
+{
+    color: #fff;
+}
+
+
+button
+{
+    cursor: pointer;
+    height: 60px;
+    width: 60px;
+    margin: 10px;
+    border: none;
+    border-radius: 50% ;
+    color: #fff;
+    font-size: 20px;
+    background: transparent;
+    box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1);
+}
+
+.bbtn
+{
+    color: rgb(49, 51, 46);
+}
+
+.obtn
+{
+    background: rgb(223, 149, 13);
+}
+

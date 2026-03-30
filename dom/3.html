@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit and remove in dom</title>
+</head>
+<style>
+    body{
+        background: black;
+        color: #fff;
+    }
+</style>
+<body>
+    <ol>
+        <li style="padding: 10px;">javaSript</li>
+    </ol>
+</body>
+
+<script>
+    //adding new list item inside the ol;
+
+   
+    const parent=document.querySelector("ol");
+    parent.classList.add("Parent");
+    parent.style.background="beige"
+    parent.style.color="black"
+    parent.style.borderRadius="20px"
+    parent.style.boxShadow = "0 10px 30px rgba(0,0,0,0.4)"
+    parent.style.margin = "40px auto";
+    parent.style.boxShadow = "0px 10px 40px rgba(255,255,255,0.3)";
+
+    function addlang(langname)
+    {
+        const name=langname;
+        
+        const addLi=document.createElement("li");
+        //it is overriding so use createnodeText ok 
+        addLi.innerText=name;
+        addLi.style.padding="10px"
+        parent.appendChild(addLi);
+    }
+
+    addlang("java");
+    addlang("python")
+   
+    function addpoti(langname)
+    {
+        const li=document.createElement("li");
+        li.style.padding="10px";
+        li.appendChild(document.createTextNode(`${langname}`))
+        document.querySelector(".Parent").appendChild(li);
+    
+    }
+
+    addpoti("golang");
+    addpoti("mongodb")
+
+    //edit 
+
+    const editml=document.querySelector("li:nth-child(2)")
+    const newli=document.createElement("li");
+    newli.textContent="mojo"
+    newli.style.padding="10px"
+    editml.replaceWith(newli);
+
+
+    //delete
+    const last_li=document.querySelector("li:last-child")
+    last_li.remove()
+
+    
+
+</script>
+</html>
